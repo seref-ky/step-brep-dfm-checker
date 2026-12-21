@@ -1,0 +1,56 @@
+{
+  "null": false,
+  "valid": true,
+  "solids": 1,
+  "shells": 1,
+  "faces": 125,
+  "edges": 327,
+  "overlaps": [],
+  "bbox_mm": [
+    120.0,
+    80.0,
+    31.5
+  ],
+  "volume_mm3": 44804.176392099616,
+  "area_mm2": 44901.671838570815,
+  "material": "abs",
+  "density_g_cm3": 1.05,
+  "mass_kg": 0.0470443852117046,
+  "stock_mm": [
+    125.0,
+    85.0,
+    36.5
+  ],
+  "allowance_mm": 2.5,
+  "pull_axis": "Z",
+  "min_draft_deg": 0.5,
+  "wall_limits_mm": [
+    1.0,
+    3.5
+  ],
+  "draft": {
+    "count": 63,
+    "minimum_deg": 0.0,
+    "zero": 2,
+    "below_limit": 2
+  },
+  "wall_mm": {
+    "count": 324,
+    "thin": 24,
+    "thick": 42,
+    "min": 0.800411,
+    "p10": 1.055955,
+    "median": 1.851892,
+    "p90": 3.790366,
+    "max": 8.531985
+  },
+  "checks": {
+    "B-Rep": "PASS",
+    "Interference": "PASS",
+    "Draft": "FAIL",
+    "Thin walls": "FAIL",
+    "Sink risk": "WARN"
+  },
+  "verdict": "FAIL",
+  "file": "IK-120_enclosure_base.step"
+}
