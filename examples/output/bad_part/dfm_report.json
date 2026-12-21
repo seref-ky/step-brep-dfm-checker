@@ -1,0 +1,56 @@
+{
+  "null": false,
+  "valid": true,
+  "solids": 1,
+  "shells": 1,
+  "faces": 11,
+  "edges": 24,
+  "overlaps": [],
+  "bbox_mm": [
+    64.0,
+    42.0,
+    18.0
+  ],
+  "volume_mm3": 10961.600000000002,
+  "area_mm2": 12377.6,
+  "material": "abs",
+  "density_g_cm3": 1.05,
+  "mass_kg": 0.011509680000000001,
+  "stock_mm": [
+    69.0,
+    47.0,
+    23.0
+  ],
+  "allowance_mm": 2.5,
+  "pull_axis": "Z",
+  "min_draft_deg": 1,
+  "wall_limits_mm": [
+    1,
+    4
+  ],
+  "draft": {
+    "count": 8,
+    "minimum_deg": 0.0,
+    "zero": 8,
+    "below_limit": 8
+  },
+  "wall_mm": {
+    "count": 50,
+    "thin": 10,
+    "thick": 0,
+    "min": 0.45,
+    "p10": 0.45,
+    "median": 2.0,
+    "p90": 2.0,
+    "max": 2.0
+  },
+  "checks": {
+    "B-Rep": "PASS",
+    "Interference": "PASS",
+    "Draft": "FAIL",
+    "Thin walls": "FAIL",
+    "Sink risk": "PASS"
+  },
+  "verdict": "FAIL",
+  "file": "bad_zero_draft_thin_wall.step"
+}
