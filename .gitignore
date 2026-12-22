@@ -8,3 +8,4 @@ dist/
 /dfm_*
 /metrics.json
 /part.stl
+.hypothesis/
